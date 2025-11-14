@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>image data test</title>
+        <style>
+            #canvas {
+                border: none;
+                background-color: black;
+            }
+
+            body {
+                line-height: 2em;
+            }
+
+            #explanation {
+                font-family: sans-serif;
+                font-size: 1.5em;
+                background-color: red;
+                display: block;
+                width: 742px;
+                padding: 15px;
+            }
+        </style>
+    </head>
+    <body>
+        <label for="cells">cell</label>
+
+        <select name="models" id="cells" onchange = "loadModel(this.value);startRun()">
+            <option value="cell wall" selected>cell wall</option>
+            <option value="centrole">centrole</option>
+            <option value="chloroplast">chloroplast</option>
+            <option value="cylia">cylia</option>
+            <option value="cytoplasm">cytoplasm</option>
+            <option value="cytoskeleton">cytoskeleton</option>
+            <option value="flagelum">flagelum</option>
+            <option value="golgi">golgi</option>
+            <option value="lysosome">lysosome</option>
+            <option value="membrane">membrane</option>
+            <option value="mitocondria">mitocondria</option>
+            <option value="neuclear pore">neuclear pore</option>
+            <option value="neucleolus">neucleolus</option>
+            <option value="neuclus">neuclus</option>
+            <option value="peroxisome">peroxisome</option>
+            <option value="ribosome">ribosome</option>
+            <option value="rough ER">rough ER</option>
+            <option value="smooth ER">smooth ER</option>
+            <option value="vacuole">vacuole</option>
+            <option value="vesicle">vesicle</option>
+        </select>
+        <input type = "file" accept = ".obj" id = "mesh">
+        <input type = "button" onclick = "updateMesh()" value = "update mesh"><br>
+        <input type = "button" onclick = "startRun();" value = "update run"><br>
+        <canvas id = "canvas"></canvas><br>
+        <p id = "explanation"></p>
+    </body>
+    <script src = "trigLookup.js"></script>
+    <script src = "vect.js"></script>
+    <script src = "utils.js"></script>
+    <script src = "init.js"></script>
+    <script src = "main.js"></script>
+</html>
